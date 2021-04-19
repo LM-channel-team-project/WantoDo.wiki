@@ -2,18 +2,18 @@
 
 [Home](https://github.com/LM-channel-team-project/WantoDo/wiki)
 
-Projects
+### Projects
 
 - a
 
-Development
+### Development
 
 - a
 
-Team
+### Team
 
 - a
 
-Trouble Shooting
+### Trouble Shooting
 
 - a
