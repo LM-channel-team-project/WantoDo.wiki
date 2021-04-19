@@ -17,5 +17,3 @@ Team
 Trouble Shooting
 
 - a
-
--a
