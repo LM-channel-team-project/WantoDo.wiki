@@ -1,1 +1,1 @@
-copyrightⓒ 2021 All rights reserved by [catleMo](https://github.com/castleMo), [youngrongoh](https://github.com/youngrongoh), [hae-on](https://github.com/hae-on), [hyunbin1](https://github.com/hyunbin1), [2-seungjin](https://github.com/2-seungjin)
+copyrightⓒ 2021 All rights reserved by [castleMo](https://github.com/castleMo), [youngrongoh](https://github.com/youngrongoh), [hae-on](https://github.com/hae-on), [hyunbin1](https://github.com/hyunbin1), [2-seungjin](https://github.com/2-seungjin)
