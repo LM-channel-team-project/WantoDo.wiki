@@ -1,1 +1,1 @@
-copyrightⓒ 2021 All rights reserved by WantoDo
+ⓒ 2021 All rights reserved by WantoDo
