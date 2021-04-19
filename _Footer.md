@@ -1,1 +1,1 @@
-copyrightⓒ 2021 All rights reserved by WantoDo
+copyrightⓒ 2021 All rights reserved by [CatleMo](https://github.com/castleMo), [youngrongoh](https://github.com/youngrongoh), [hae-on](https://github.com/hae-on), [hyunbin1](https://github.com/hyunbin1), [2-seungjin](https://github.com/2-seungjin)
