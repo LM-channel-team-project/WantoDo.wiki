@@ -13,7 +13,7 @@
 영롱: 투두리스트 만들기, 
 성모: 웹 푸시 알림 확인하기, 투두 등록 API 만들기
 
-3. 이번 주 목표  :heavy_check_mark:   :x:
+3. 이번 주 목표  :heavy_check_mark:   :x: ✔️ :heavy_check_mark:
 
 | 영롱☑️◻︎☑︎☐x    
                                                                                              | 성모                                                   | 현빈                                            | 승진                                                 | 솔비                                                 |
