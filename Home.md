@@ -1,3 +1,4 @@
+![sample title image](https://user-images.githubusercontent.com/64844815/115382732-f7c4a180-a20f-11eb-98f6-972038538184.png)
 WantoDo는 이렇게 만들어졌습니다.  
 프로젝트 정리, 협업 과정에 대한 기록입니다.
   
