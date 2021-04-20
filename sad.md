@@ -15,8 +15,9 @@
 
 3. 이번 주 목표  
 
-| 영롱                                                                                                    | 성모                                                   | 현빈                                            | 승진                                                 | 솔비                                                 |
+| 영롱☑️◻︎☑︎☐x    :x:
+:heavy_check_mark:                                                                                                | 성모                                                   | 현빈                                            | 승진                                                 | 솔비                                                 |
 |---------------------------------------------------------------------------------------------------------|--------------------------------------------------------|-------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
-| ✅ 투두 등록 API 만들기asdfasdfasdfdhgdfgsknjgskjlgdsjklgdkjlgdsfkjgsgkjkj | <input type="checkbox" checked>  웹 푸시 알림 확인하기 | <input type="checkbox" checked>  반복 알고리즘1 | <input type="checkbox" checked> 투두 등록 API 만들기 | ☑️◻︎☑︎☐ 투두 등록 API 만들기 |
+| ✅ 투두 등록 API 만들기asdfasdfasdfdhgdfgsknjgskjlgdsjklgdkjlgdsfkjgsgkjkj | <input type="checkbox" checked>  웹 푸시 알림 확인하기 | <input type="checkbox" checked>  반복 알고리즘1 | <input type="checkbox" checked> 투두 등록 API 만들기 |  투두 등록 API 만들기 |
 | <input type="checkbox" checked>  항목1                                                                  | <input type="checkbox" checked>  항목1                 | <input type="checkbox" checked>  항목1          | <input type="checkbox" checked>  항목1               | <input type="checkbox" checked>  항목1               |
 | 80%                                                                                                     | 89%                                                    | 70%                                             |                                                      |                                                      |
