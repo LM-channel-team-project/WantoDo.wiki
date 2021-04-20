@@ -10,7 +10,9 @@
 
 ### Development
 
-- a
+- [팀원소개](https://github.com/LM-channel-team-project/WantoDo/wiki/팀원소개)
+- [업무 분담 & 협업](https://github.com/LM-channel-team-project/WantoDo/wiki/업무 분담 & 협업)
+- [회원노트](https://github.com/LM-channel-team-project/WantoDo/wiki/회원노트)
 
 ### Team
 
