@@ -7,6 +7,7 @@
 - [디자인](https://github.com/LM-channel-team-project/WantoDo/wiki/디자인)
 - [기능명세](https://github.com/LM-channel-team-project/WantoDo/wiki/기능명세)
 - [버전](https://github.com/LM-channel-team-project/WantoDo/wiki/버전)
+- [Wantodo 소개](https://github.com/LM-channel-team-project/WantoDo/wiki/Wantodo-소개)
 
 ### Team
 
