@@ -1,19 +1,19 @@
 ![sample title image](https://user-images.githubusercontent.com/64844815/115382732-f7c4a180-a20f-11eb-98f6-972038538184.png)
-WantoDo는 이렇게 만들어졌습니다.  
+### :speech_balloon: WantoDo는 이렇게 만들어졌습니다.  
 프로젝트 정리, 협업 과정에 대한 기록입니다.
   
 <br/>
 
-## WantoDo?
+## :date: WantoDo?
 
 반 쪽짜리 일정관리는 이제 그만,  
 WantoDo 하나로 여러분의 일상을 편하게 관리하고 쉽게 좋은 습관들로 채워갈 수 있습니다.
 
-[Go to WantoDo Service Page](https://)
+[Go to WantoDo Service Page ](https://)
 
 <br/>
 
-### WantoDo를 만든 이유
+### :information_desk_person: WantoDo를 만든 이유
 
 투두를 등록하고 또 캘린더에 같은 일정을 등록하고..
 하루를 보람있게 살아보려고 시작한 일정 관리지만,
@@ -24,7 +24,7 @@ WantoDo 하나로 여러분의 일상을 편하게 관리하고 쉽게 좋은 �
 
 <br/>
 
-### 진행 기간
+### :calendar: 진행 기간
 
 | WEEK01        | WEEK02        | WEEK03        | WEEK04        | WEEK05        |
 |---------------|---------------|---------------|---------------|---------------|
@@ -32,7 +32,7 @@ WantoDo 하나로 여러분의 일상을 편하게 관리하고 쉽게 좋은 �
 
 <br/>
 
-### 회의 기록
+### :memo: 회의 기록
 
 | 일 | 월 | 화 | 수 | 목  | 금 | 토  |
 |----|----|----|----|-----|----|-----|
@@ -44,7 +44,7 @@ WantoDo 하나로 여러분의 일상을 편하게 관리하고 쉽게 좋은 �
 
 <br/>
 
-### 우리는 WantoDo!
+### :v: 우리는 WantoDo입니다
 
 - 강성모 ( [@castleMo](https://github.com/castleMo) | 백엔드 )
 
