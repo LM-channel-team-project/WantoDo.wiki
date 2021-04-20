@@ -14,8 +14,8 @@
 
 ### Team
 
-- [팀원소개](https://github.com/LM-channel-team-project/WantoDo/wiki/팀원-소개)
-- [업무 분담 & 협업](https://github.com/LM-channel-team-project/WantoDo/wiki/업무-분담-&-협업)
+- [팀원 소개](https://github.com/LM-channel-team-project/WantoDo/wiki/팀원-소개)
+- [협업 방식](https://github.com/LM-channel-team-project/WantoDo/wiki/협업-방식)
 
 ### Trouble Shooting
 
