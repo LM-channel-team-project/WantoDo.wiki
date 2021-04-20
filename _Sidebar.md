@@ -15,5 +15,3 @@
 - [회의 노트](https://github.com/LM-channel-team-project/WantoDo/wiki/회의-노트)
 
 ### Trouble Shooting
-
-- a
