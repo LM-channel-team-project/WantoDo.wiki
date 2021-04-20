@@ -1,4 +1,4 @@
-## [Home](https://github.com/LM-channel-team-project/WantoDo/wiki/WantoDo-Wiki-Home)
+## [Home](https://github.com/LM-channel-team-project/WantoDo/wiki)
 
 ## Project
 
