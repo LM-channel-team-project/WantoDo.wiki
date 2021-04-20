@@ -6,6 +6,6 @@
 ```
 ```
 ### Back
-![image](https://user-images.githubusercontent.com/63537486/115384278-d1076a80-a211-11eb-8aeb-23cc6e9149d7.png)
+![image](https://user-images.githubusercontent.com/63537486/115384485-11ff7f00-a212-11eb-813b-f07767e8831a.png)
 
 ## DB 스키마 구조
