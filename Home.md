@@ -39,8 +39,12 @@ WantoDo 하나로 여러분의 일상을 편하게 관리하고 쉽게 좋은 �
 
 ## 팀 소개
 
-- 강성모 [@castleMo](https://github.com/castleMo) - 백엔드
-- 김현빈 [@hyunbin1](https://github.com/hyunbin1) - 백엔드
-- 백솔비 [@hae-on](https://github.com/hae-on) - 프론트엔드
-- 오영롱 [@youngrongoh](https://github.com/youngrongoh) - 프론트엔드
-- 이승진 [@2-seungjin](https://github.com/2-seungjin) - 프론트엔드
+- 강성모 ( [@castleMo](https://github.com/castleMo) | 백엔드 )
+
+- 김현빈 ( [@hyunbin1](https://github.com/hyunbin1) | 백엔드 )
+
+- 백솔비 ( [@hae-on](https://github.com/hae-on) | 프론트엔드 )
+
+- 오영롱 ( [@youngrongoh](https://github.com/youngrongoh) | 프론트엔드 )
+
+- 이승진 ( [@2-seungjin](https://github.com/2-seungjin) | 프론트엔드 )
