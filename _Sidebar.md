@@ -4,7 +4,7 @@
 
 - [Wantodo 소개](https://github.com/LM-channel-team-project/WantoDo/wiki/Wantodo-소개)
 - [디자인 리소스](https://github.com/LM-channel-team-project/WantoDo/wiki/디자인-리소스)
-- [기능 소개서](https://github.com/LM-channel-team-project/WantoDo/wiki/기능-소개서)
+- [기능 명세서](https://github.com/LM-channel-team-project/WantoDo/wiki/기능-명세서)
 - [Backend API Docs](https://github.com/LM-channel-team-project/WantoDo/wiki/Backend-API-Docs)
 - [버전](https://github.com/LM-channel-team-project/WantoDo/wiki/버전)
 
